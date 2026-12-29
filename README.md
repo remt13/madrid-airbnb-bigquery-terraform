@@ -1,5 +1,7 @@
 # Madrid Airbnb: listings and prices
 
+[![Terraform check](https://github.com/remt13/madrid-airbnb-bigquery-terraform/actions/workflows/terraform-check.yml/badge.svg)](https://github.com/remt13/madrid-airbnb-bigquery-terraform/actions/workflows/terraform-check.yml)
+
 An analysis of Madrid's Airbnb listings built end to end on free tools: the infrastructure is defined with **Terraform**, the data lives in **BigQuery**, the analysis is written in **SQL**, and the results are shown in a **Data Studio** dashboard.
 
 ## Dashboard
