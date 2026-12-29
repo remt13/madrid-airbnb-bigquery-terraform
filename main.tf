@@ -61,6 +61,7 @@ resource "google_bigquery_table" "listings_clean" {
   dataset_id          = google_bigquery_dataset.airbnb.dataset_id
   table_id            = "listings_clean"
   deletion_protection = false
+  depends_on          = [google_bigquery_table.listings]
 
   view {
     query          = "SELECT * EXCEPT (host_name) FROM `airbnb-madrid-518002.airbnb_madrid.listings` WHERE price is NULL OR price <= 5000"
